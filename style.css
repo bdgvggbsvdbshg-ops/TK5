@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Nút tiêu đề (Header) */
+.accordion-header {
+    background-color: #f1f1f1;
+    color: #333;
+    cursor: pointer;
+    padding: 15px 20px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+/* Hiệu ứng khi hover hoặc khi accordion đang mở */
+.accordion-header:hover, .accordion-header.active {
+    background-color: #ddd;
+}
+
+/* Phần nội dung ẩn (Content) */
+.accordion-content {
+    background-color: white;
+    padding: 0 20px;
+    
+    /* Cốt lõi của bài toán: Đặt max-height mặc định bằng 0 và ẩn phần bị tràn */
+    max-height: 0;
+    overflow: hidden;
+    
+    /* Hiệu ứng trượt mượt mà khi chiều cao thay đổi */
+    transition: max-height 0.3s ease-out;
+}
+
+/* Class được thêm vào bằng JavaScript để hiển thị nội dung */
+.accordion-content.show {
+    max-height: 200px; /* Giá trị đủ lớn để chứa hết nội dung bên trong */
+}
+
+.content-text {
+    padding: 15px 0;
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập TK5: Accordion</title>
+    <!-- Nhúng file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Bài tập TK5: Accordion đơn giản</h2>
+
+    <!-- Giao diện Accordion -->
+    <button class="accordion-header">Bấm vào đây để xem nội dung</button>
+    <div class="accordion-content">
+        <p class="content-text">
+            Đây là phần nội dung đã được ẩn đi. 
+            Khi bạn bấm vào tiêu đề, class "show" sẽ được thêm vào (hoặc gỡ bỏ) 
+            thông qua lệnh <strong>classList.toggle()</strong>. Nhờ kết hợp với 
+            <strong>max-height</strong> và <strong>transition</strong> trong CSS, 
+            nội dung sẽ tạo ra hiệu ứng trượt mượt mà.
+        </p>
+    </div>
+
+    <!-- Nhúng file JavaScript (nên để ngay trước thẻ đóng body) -->
+    <script src="script.js"></script>
+</body>
+</html>
